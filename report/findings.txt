@@ -1,0 +1,16 @@
+
+EXPLORATORY DATA ANALYSIS REPORT
+
+Dataset:
+Heart Disease Dataset
+
+Key Findings:
+1. Most patients are middle-aged and older adults.
+2. Heart disease cases are well represented in the dataset.
+3. Cholesterol levels vary significantly among patients.
+4. Correlation heatmap identifies important relationships between variables.
+5. Age and cholesterol show visible patterns across disease categories.
+
+Conclusion:
+EDA helped identify trends, distributions, and relationships
+between important health attributes related to heart disease.
